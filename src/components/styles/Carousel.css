@@ -1,0 +1,16 @@
+.banner-swiper {
+  width: 100%;
+}
+
+.banner-swiper img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  .banner-swiper img {
+    height: 320px;
+  }
+}

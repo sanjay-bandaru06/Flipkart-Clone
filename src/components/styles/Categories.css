@@ -1,0 +1,19 @@
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 14px;
+  padding: 16px;
+  background: white;
+}
+
+.category {
+  text-align: center;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.cat-icon {
+  font-size: 28px;
+  color: #2874f0;
+  margin-bottom: 6px;
+}

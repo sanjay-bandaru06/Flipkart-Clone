@@ -1,7 +1,7 @@
-import Auth from "./components/Auth";
+import Home from "./components/Home";
 
 function App() {
-  return <Auth />;
+  return <Home />;
 }
 
 export default App;
