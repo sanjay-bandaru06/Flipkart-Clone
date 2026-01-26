@@ -4,12 +4,14 @@
   gap: 14px;
   padding: 16px;
   background: white;
+ 
 }
 
 .category {
   text-align: center;
   font-size: 13px;
   cursor: pointer;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .cat-icon {
