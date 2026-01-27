@@ -6,13 +6,13 @@ const Auth = () => {
   const [isLogin, setIsLogin] = useState(true);
 
   return (
-    <>
+    <div>
       {isLogin ? (
         <Login switchToSignup={() => setIsLogin(false)} />
       ) : (
         <Signup switchToLogin={() => setIsLogin(true)} />
       )}
-    </>
+    </div>
   );
 };
 
