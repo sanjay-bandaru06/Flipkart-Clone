@@ -3,6 +3,8 @@ import Navbar from "./components/Navbar";
 import Login from "./components/Login";
 import Categories from "./components/Categories";
 import BannerCarousel from "./components/BannerCarousel";
+import DealsSection from "./components/DealsSection";
+import PromoBanners from "./components/PromoBanners";
 
 function App() {
   return (
@@ -14,7 +16,9 @@ function App() {
           element={
             <>
               <Categories />
-               <BannerCarousel />
+              <BannerCarousel />
+              <DealsSection />
+              <PromoBanners />
             </>
           }
         />

@@ -1,0 +1,93 @@
+.deals {
+  background: #fff;
+  margin: 12px;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* Header */
+.deals-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.deals-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #212121;
+}
+
+/* View all button */
+.view-btn {
+  background: #2874f0;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-btn:hover {
+  background: #1f5fd1;
+}
+
+/* Horizontal scroll row */
+.deal-row {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 12px;
+}
+
+.deal-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.deal-row::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* Individual card */
+.deal-card {
+  min-width: 170px;
+  padding: 12px 8px;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #eaeaea;
+  border-radius: 6px;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.deal-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+
+/* Text */
+.name {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #212121;
+}
+
+.price {
+  color: #388e3c;
+  font-weight: 600;
+  margin-top: 6px;
+  font-size: 15px;
+}

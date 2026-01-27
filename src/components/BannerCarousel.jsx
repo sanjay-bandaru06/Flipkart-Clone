@@ -14,15 +14,23 @@ export default function BannerCarousel() {
       className="banner-swiper"
     >
       <SwiperSlide>
-        <img src="https://rukminim2.flixcart.com/fk-p-flap/960/160/image/fa52321c1a397bd4.png?q=60" />
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/67a2ccf700aeef6a.jpg?q=60" />
       </SwiperSlide>
 
       <SwiperSlide>
-        <img src="https://rukminim2.flixcart.com/fk-p-flap/2020/340/image/1338bd4fc60390d8.jpg?q=60" />
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/cfde6a9e800a107a.png?q=60" />
       </SwiperSlide>
 
       <SwiperSlide>
-        <img src="https://rukminim2.flixcart.com/fk-p-flap/2020/340/image/36a32883667b013d.png?q=60" />
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/54fe7fb6e06da4cf.png?q=60" />
+      </SwiperSlide>
+
+      <SwiperSlide>
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/fa52321c1a397bd4.png?q=60" />
+      </SwiperSlide>
+
+      <SwiperSlide>
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/2ec5357fa1787447.jpg?q=60" />
       </SwiperSlide>
     </Swiper>
   );
